@@ -8,7 +8,7 @@
 //                                  stance-inheritance mode.
 //   GET  /api/health             — { ok, hasKey, storage }.
 //
-// Persistence: files under packages/beevibe-crystal/.capsules/<id>.json.
+// Persistence: files under .capsules/<id>.json.
 // No accounts, no auth, no expiration — v0 demo only.
 
 import http from "node:http";

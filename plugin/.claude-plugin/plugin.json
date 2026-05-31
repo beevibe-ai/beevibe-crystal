@@ -6,9 +6,9 @@
     "name": "Beevibe",
     "url": "https://github.com/beevibe-ai"
   },
-  "repository": "https://github.com/beevibe-ai/beevibe/tree/main/packages/beevibe-crystal",
+  "repository": "https://github.com/beevibe-ai/beevibe-crystal",
   "license": "Apache-2.0",
-  "homepage": "https://github.com/beevibe-ai/beevibe/tree/main/packages/beevibe-crystal",
+  "homepage": "https://github.com/beevibe-ai/beevibe-crystal",
   "keywords": [
     "claude-code",
     "share",

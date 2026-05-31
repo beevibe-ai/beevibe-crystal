@@ -5,20 +5,19 @@
   "description": "Beevibe Crystal - turn AI sessions into shareable, queryable capsules. 3D crystal ball viewer + chat + mind map navigation.",
   "license": "Apache-2.0",
   "author": "Zhe Pang",
-  "homepage": "https://github.com/beevibe-ai/beevibe/tree/main/packages/beevibe-crystal",
+  "homepage": "https://github.com/beevibe-ai/beevibe-crystal",
   "repository": {
     "type": "git",
-    "url": "https://github.com/beevibe-ai/beevibe.git",
-    "directory": "packages/beevibe-crystal"
+    "url": "https://github.com/beevibe-ai/beevibe-crystal.git"
   },
   "type": "module",
   "scripts": {
     "dev": "concurrently -n server,viewer -c blue,magenta \"pnpm run server\" \"pnpm run viewer\"",
     "server": "node server.mjs",
     "viewer": "vite",
-    "setup": "node crystal-doctor.mjs setup",
-    "doctor": "node crystal-doctor.mjs",
-    "serve": "node crystal-serve.mjs",
+    "crystal:setup": "node crystal-doctor.mjs setup",
+    "crystal:doctor": "node crystal-doctor.mjs",
+    "crystal:serve": "node crystal-serve.mjs",
     "build": "vite build",
     "typecheck": "pnpm run lint",
     "lint": "node --check server.mjs && node --check vite.config.js && node --check crystal-doctor.mjs && node --check crystal-serve.mjs",

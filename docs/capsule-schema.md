@@ -70,7 +70,7 @@ about their capsule "speaking for them".
 ## Persistence
 
 The server stores capsules on the filesystem at
-`packages/beevibe-crystal/.capsules/<id>.json` (gitignored). The browser also caches a
+`.capsules/<id>.json` (gitignored). The browser also caches a
 copy in `localStorage` for instant loads. The viewer hydrates from
 localStorage first, then falls back to `GET /api/capsules/:id` for capsules
 that came from someone else's publish.

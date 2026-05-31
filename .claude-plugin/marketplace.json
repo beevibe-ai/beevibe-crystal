@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "beevibe-crystal",
+  "description": "Beevibe Crystal — publish a Claude Code session as a shareable, queryable capsule.",
+  "owner": {
+    "name": "Beevibe",
+    "email": "hello@beevibe.ai",
+    "url": "https://github.com/beevibe-ai"
+  },
+  "plugins": [
+    {
+      "name": "crystal",
+      "description": "Publish your current Claude Code session as a queryable capsule. Visitors get a share URL; the capsule answers in your voice with the full session as context.",
+      "author": { "name": "Beevibe" },
+      "category": "collaboration",
+      "source": "./plugin",
+      "homepage": "https://github.com/beevibe-ai/beevibe-crystal"
+    }
+  ]
+}

@@ -26,7 +26,7 @@ ephemeral — the URL lives only while the process runs. Then run `/crystal:publ
 in a Claude Code session and the capsule link uses that public URL.
 
 Local only (no tunnel): `pnpm crystal:dev` — viewer on <http://localhost:5273>,
-capsules stored under `packages/beevibe-crystal/.capsules`. Check key status any
+capsules stored under `.capsules`. Check key status any
 time with `pnpm crystal:doctor`.
 
 ## Publish From Claude Code
@@ -100,7 +100,7 @@ pnpm crystal:viewer   # web on :5273
   - Drag-drop importer.
   - Chat surface for visitors.
   - Mind map navigation for the public surface.
-- **Storage** - local filesystem at `packages/beevibe-crystal/.capsules/<id>.json`.
+- **Storage** - local filesystem at `.capsules/<id>.json`.
   No auth, accounts, or expiration in v0.
 
 ## What's Deliberately Not Here
